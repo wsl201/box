@@ -49,37 +49,37 @@ http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.20:6088
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.245:7832
 #EXTINF:-1 group-title="卫视•内网" tvg-name="江苏卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/江苏卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",江苏卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.165:7192
-#EXTINF:-1 group-title="卫视•内网" tvg-name="江苏卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/江苏卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",江苏卫视4K
+#EXTINF:-1 group-title="卫视•内网" tvg-name="江苏卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/江苏卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",江苏卫视4K
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.37:4088
 #EXTINF:-1 group-title="卫视•内网" tvg-name="东方卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/东方卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",东方卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.163:7176
-#EXTINF:-1 group-title="卫视•内网" tvg-name="东方卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/东方卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",东方卫视4K
+#EXTINF:-1 group-title="卫视•内网" tvg-name="东方卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/东方卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",东方卫视4K
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.79.39:4428
 #EXTINF:-1 group-title="卫视•内网" tvg-name="浙江卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/浙江卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",浙江卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.164:7184
-#EXTINF:-1 group-title="卫视•内网" tvg-name="浙江卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/浙江卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",浙江卫视4K
+#EXTINF:-1 group-title="卫视•内网" tvg-name="浙江卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/浙江卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",浙江卫视4K
 http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$ali
-#EXTINF:-1 group-title="卫视•内网" tvg-name="浙江卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/浙江卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",浙江卫视4K
+#EXTINF:-1 group-title="卫视•内网" tvg-name="浙江卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/浙江卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",浙江卫视4K
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.79.28:4336$内网
 #EXTINF:-1 group-title="卫视•内网" tvg-name="东南卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/东南卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",东南卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.22:6104
 #EXTINF:-1 group-title="卫视•内网" tvg-name="广东卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/广东卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",广东卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.161:7160
-#EXTINF:-1 group-title="卫视•内网" tvg-name="广东卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/广东卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",广东卫视4K
+#EXTINF:-1 group-title="卫视•内网" tvg-name="广东卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/广东卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",广东卫视4K
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.79.25:4312
 #EXTINF:-1 group-title="卫视•内网" tvg-name="深圳卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/深圳卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",深圳卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.156:7120
-#EXTINF:-1 group-title="卫视•内网" tvg-name="深圳卫视·" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/深圳卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",深圳卫视4K
+#EXTINF:-1 group-title="卫视•内网" tvg-name="深圳卫视·" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/深圳卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",深圳卫视4K
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.79.26:4320
 #EXTINF:-1 group-title="卫视•内网" tvg-name="广西卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/广西卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",广西卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.70:6432
-#EXTINF:-1 group-title="卫视•内网" tvg-name="云南卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/云南卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",云南卫视
+#EXTINF:-1 group-title="卫视•内网" tvg-name="云南卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/云南卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",云南卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.89:6584
 #EXTINF:-1 group-title="卫视•内网" tvg-name="贵州卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/贵州卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",贵州卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.244:7824
 #EXTINF:-1 group-title="卫视•内网" tvg-name="四川卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/四川卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",四川卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.30:6168
-#EXTINF:-1 group-title="卫视•内网" tvg-name="四川卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/四川卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",四川卫视4K
+#EXTINF:-1 group-title="卫视•内网" tvg-name="四川卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/四川卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",四川卫视4K
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.79.51:4520
 #EXTINF:-1 group-title="卫视•内网" tvg-name="重庆卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/重庆卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",重庆卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.31:6176
@@ -93,11 +93,11 @@ http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.159:7144
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.168:7216
 #EXTINF:-1 group-title="卫视•内网" tvg-name="湖南卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/湖南卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",湖南卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.160:7152
-#EXTINF:-1 group-title="卫视•内网" tvg-name="湖南卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/湖南卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",湖南卫视4K
+#EXTINF:-1 group-title="卫视•内网" tvg-name="湖南卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/湖南卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",湖南卫视4K
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8$mgtv
-#EXTINF:-1 group-title="卫视•内网" tvg-name="湖南卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/湖南卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",湖南卫视4K
+#EXTINF:-1 group-title="卫视•内网" tvg-name="湖南卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/湖南卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",湖南卫视4K
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8$mgtv2
-#EXTINF:-1 group-title="卫视•内网" tvg-name="湖南卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/湖南卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",湖南卫视4K
+#EXTINF:-1 group-title="卫视•内网" tvg-name="湖南卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/湖南卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",湖南卫视4K
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.79.38:4416$内网
 #EXTINF:-1 group-title="卫视•内网" tvg-name="吉林卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/吉林卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",吉林卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.79.48:4496
@@ -105,17 +105,17 @@ http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.79.48:4496
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.26:6136
 #EXTINF:-1 group-title="卫视•内网" tvg-name="内蒙古卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/内蒙古卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",内蒙古卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.103:6696
-#EXTINF:-1 group-title="卫视•内网" tvg-name="宁夏卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/宁夏卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",宁夏卫视
+#EXTINF:-1 group-title="卫视•内网" tvg-name="宁夏卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/宁夏卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",宁夏卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.79.4:4144
 #EXTINF:-1 group-title="卫视•内网" tvg-name="青海卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/青海卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",青海卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.102:6688
 #EXTINF:-1 group-title="卫视•内网" tvg-name="三沙卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/三沙卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",三沙卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.27:6144
-#EXTINF:-1 group-title="卫视•内网" tvg-name="厦门卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/厦门卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",厦门卫视
+#EXTINF:-1 group-title="卫视•内网" tvg-name="厦门卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/厦门卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",厦门卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.246:7840
 #EXTINF:-1 group-title="卫视•内网" tvg-name="山东卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/山东卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",山东卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.169:7224
-#EXTINF:-1 group-title="卫视•内网" tvg-name="山东卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/山东卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",山东卫视4K
+#EXTINF:-1 group-title="卫视•内网" tvg-name="山东卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/山东卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",山东卫视4K
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.79.29:4344
 #EXTINF:-1 group-title="卫视•内网" tvg-name="山西卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/山西卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",山西卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.95:6632
@@ -123,7 +123,7 @@ http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.95:6632
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.88:6576
 #EXTINF:-1 group-title="卫视•内网" tvg-name="甘肃卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/甘肃卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",甘肃卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.79.36:4400
-#EXTINF:-1 group-title="卫视•内网" tvg-name="西藏卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/西藏卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",西藏卫视
+#EXTINF:-1 group-title="卫视•内网" tvg-name="西藏卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/西藏卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",西藏卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.79.1:4120
 #EXTINF:-1 group-title="卫视•内网" tvg-name="新疆卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/新疆卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",新疆卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.79.2:4128
@@ -409,109 +409,6 @@ http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.79.16:4240
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.79.8:4176
 
 #EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV1" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV1.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-1 综合
-http://itms4.sdlk.vip:6721/hls/200/index.m3u8
-#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV2" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV2.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-2 财经
-http://itms4.sdlk.vip:6721/hls/217/index.m3u8
-#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV3" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV3.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-3 综艺
-http://itms4.sdlk.vip:6721/hls/181/index.m3u8
-#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV4" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV4.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-4 中文国际
-http://itms4.sdlk.vip:6721/hls/216/index.m3u8
-#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV5" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV5.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-5 体育
-http://itms4.sdlk.vip:6721/hls/202/index.m3u8
-#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV5+" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV5 .png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-5+ 体育赛事
-http://go.bkpcp.top/mg/cctv5p
-#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV6" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV6.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-6 电影
-http://itms4.sdlk.vip:6721/hls/203/index.m3u8
-#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV7" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV7.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-7 国防军事
-http://itms4.sdlk.vip:6721/hls/215/index.m3u8
-#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV8" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV8.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-8 电视剧
-http://itms4.sdlk.vip:6721/hls/204/index.m3u8
-#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV9" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV9.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-9 纪录
-http://itms4.sdlk.vip:6721/hls/214/index.m3u8
-#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV10" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV10.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-10 科教
-http://itms4.sdlk.vip:6721/hls/213/index.m3u8
-#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV11" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV11.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-11 戏曲
-http://itms4.sdlk.vip:6721/hls/205/index.m3u8
-#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV12" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV12.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-12 社会与法
-http://itms4.sdlk.vip:6721/hls/212/index.m3u8
-#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV13" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV13.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-13 新闻
-http://itms4.sdlk.vip:6721/hls/206/index.m3u8
-#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV14" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV14.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-14 少儿
-http://itms4.sdlk.vip:6721/hls/211/index.m3u8
-#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV15" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV15.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-15 音乐
-http://itms4.sdlk.vip:6721/hls/207/index.m3u8
-
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="湖南卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/湖南卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",湖南卫视4K
-http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="湖南卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/湖南卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",湖南卫视4K
-http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="浙江卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/浙江卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",浙江卫视4K
-http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
-
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="安徽卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/安徽卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",安徽卫视
-http://itms4.sdlk.vip:6721/hls/253/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="辽宁卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/辽宁卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",辽宁卫视
-http://itms4.sdlk.vip:6721/hls/238/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="东方卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/东方卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",东方卫视
-http://itms4.sdlk.vip:6721/hls/219/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="北京卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/北京卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",北京卫视
-http://itms4.sdlk.vip:6721/hls/218/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="浙江卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/浙江卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",浙江卫视
-http://itms4.sdlk.vip:6721/hls/248/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="湖南卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/湖南卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",湖南卫视
-http://itms4.sdlk.vip:6721/hls/252/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="湖北卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/湖北卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",湖北卫视
-http://itms4.sdlk.vip:6721/hls/237/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="江苏卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/江苏卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",江苏卫视
-http://itms4.sdlk.vip:6721/hls/229/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="江西卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/江西卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",江西卫视
-http://itms4.sdlk.vip:6721/hls/230/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="广东卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/广东卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",广东卫视
-http://itms4.sdlk.vip:6721/hls/222/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="广西卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/广西卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",广西卫视
-http://itms4.sdlk.vip:6721/hls/223/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="深圳卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/深圳卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",深圳卫视
-http://itms4.sdlk.vip:6721/hls/242/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="河北卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/河北卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",河北卫视
-http://itms4.sdlk.vip:6721/hls/254/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="河南卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/河南卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",河南卫视
-http://itms4.sdlk.vip:6721/hls/226/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="山东卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/山东卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",山东卫视
-http://itms4.sdlk.vip:6721/hls/208/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="山西卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/山西卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",山西卫视
-http://itms4.sdlk.vip:6721/hls/240/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="东南卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/东南卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",东南卫视
-http://itms4.sdlk.vip:6721/hls/220/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="天津卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/天津卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",天津卫视
-http://itms4.sdlk.vip:6721/hls/236/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="黑龙江卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/黑龙江卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",黑龙江卫视
-http://itms4.sdlk.vip:6721/hls/227/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="吉林卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/吉林卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",吉林卫视
-http://itms4.sdlk.vip:6721/hls/228/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="重庆卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/重庆卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",重庆卫视
-http://itms4.sdlk.vip:6721/hls/249/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="四川卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/四川卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",四川卫视
-http://itms4.sdlk.vip:6721/hls/243/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="贵州卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/贵州卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",贵州卫视
-http://itms4.sdlk.vip:6721/hls/224/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="海南卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/海南卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",海南卫视
-http://itms4.sdlk.vip:6721/hls/225/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="青海卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/青海卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",青海卫视
-http://itms4.sdlk.vip:6721/hls/234/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="陕西卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/陕西卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",陕西卫视
-http://itms4.sdlk.vip:6721/hls/241/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="宁夏卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/宁夏卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",宁夏卫视
-http://itms4.sdlk.vip:6721/hls/233/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="甘肃卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/甘肃卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",甘肃卫视
-http://itms4.sdlk.vip:6721/hls/221/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="云南卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/云南卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",云南卫视
-http://itms4.sdlk.vip:6721/hls/247/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="内蒙古卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/内蒙古卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",内蒙古卫视
-http://itms4.sdlk.vip:6721/hls/232/index.m3u8
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="西藏卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/西藏卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",西藏卫视
-http://itms4.sdlk.vip:6721/hls/244/index.m3u8
-
-#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV1" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV1.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-1 综合
 http://go.bkpcp.top/mg/cctv1
 #EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV2" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV2.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-2 财经
 http://go.bkpcp.top/mg/cctv2
@@ -548,6 +445,13 @@ http://go.bkpcp.top/mg/cctv16
 #EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV17" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV17.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-17 农业农村
 http://go.bkpcp.top/mg/cctv17
 
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="湖南卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/湖南卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",湖南卫视4K
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="湖南卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/湖南卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",湖南卫视4K
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="浙江卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/浙江卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",浙江卫视4K
+http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+
 #EXTINF:-1 group-title="卫视•咪咕" tvg-name="安徽卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/安徽卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",安徽卫视
 http://go.bkpcp.top/mg/ahws
 #EXTINF:-1 group-title="卫视•咪咕" tvg-name="辽宁卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/辽宁卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",辽宁卫视
@@ -582,7 +486,7 @@ http://go.bkpcp.top/mg/sxws
 http://go.bkpcp.top/mg/szws
 #EXTINF:-1 group-title="卫视•咪咕" tvg-name="新疆卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/新疆卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",新疆卫视
 http://go.bkpcp.top/mg/xjws
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="云南卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/云南卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",云南卫视
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="云南卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/云南卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",云南卫视
 http://go.bkpcp.top/mg/ynws
 #EXTINF:-1 group-title="卫视•咪咕" tvg-name="浙江卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/浙江卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",浙江卫视
 http://go.bkpcp.top/mg/zjws
@@ -610,10 +514,141 @@ http://go.bkpcp.top/mg/scws
 http://go.bkpcp.top/mg/gzws
 #EXTINF:-1 group-title="卫视•咪咕" tvg-name="内蒙古卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/内蒙古卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",内蒙古卫视
 http://go.bkpcp.top/mg/nmgws
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="西藏卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/西藏卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",西藏卫视
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="西藏卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/西藏卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",西藏卫视
 http://go.bkpcp.top/mg/xzws
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="厦门卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/厦门卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",厦门卫视
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="厦门卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/厦门卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",厦门卫视
 http://go.bkpcp.top/mg/xmws
+
+#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV1" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV1.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-1 综合
+http://45.78.61.93:1234/608807420
+#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV2" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV2.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-2 财经
+http://45.78.61.93:1234/631780532
+#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV3" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV3.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-3 综艺
+http://45.78.61.93:1234/624878271
+#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV4" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV4.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-4 中文国际
+http://45.78.61.93:1234/631780421
+#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV5" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV5.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-5 体育
+http://45.78.61.93:1234/641886683
+#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV5+" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV5 .png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-5+ 体育赛事
+http://45.78.61.93:1234/641886773
+#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV6" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV6.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-6 电影
+http://45.78.61.93:1234/624878396
+#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV7" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV7.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-7 国防军事
+http://45.78.61.93:1234/673168121
+#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV8" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV8.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-8 电视剧
+http://45.78.61.93:1234/624878356
+#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV9" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV9.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-9 纪录
+http://45.78.61.93:1234/673168140
+#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV10" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV10.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-10 科教
+http://45.78.61.93:1234/624878405
+#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV11" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV11.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-11 戏曲
+http://45.78.61.93:1234/667987558
+#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV12" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV12.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-12 社会与法
+http://45.78.61.93:1234/673168185
+#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV13" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV13.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-13 新闻
+http://45.78.61.93:1234/608807423
+#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV14" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV14.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-14 少儿
+http://45.78.61.93:1234/624878440
+#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV15" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV15.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-15 音乐
+http://45.78.61.93:1234/673168223
+#EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV17" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV17.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-17 农业农村
+http://45.78.61.93:1234/673168256
+
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="东方卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/东方卫视.png" http-user-agent="okHttp/Mod-1.4.0.0",东方卫视
+http://45.78.61.93:1234/651632648
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="江苏卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/江苏卫视.png" http-user-agent="okHttp/Mod-1.4.0.0",江苏卫视
+http://45.78.61.93:1234/623899368
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="广东卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/广东卫视.png" http-user-agent="okHttp/Mod-1.4.0.0",广东卫视
+http://45.78.61.93:1234/608831231
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="北京卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/北京卫视.png" http-user-agent="okHttp/Mod-1.4.0.0",北京卫视
+http://45.78.61.93:1234/630287636
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="辽宁卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/辽宁卫视.png" http-user-agent="okHttp/Mod-1.4.0.0",辽宁卫视
+http://45.78.61.93:1234/630291707
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="河北卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/河北卫视.png" http-user-agent="okHttp/Mod-1.4.0.0",河北卫视
+http://45.78.61.93:1234/962042070
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="江西卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/江西卫视.png" http-user-agent="okHttp/Mod-1.4.0.0",江西卫视
+http://45.78.61.93:1234/783847495
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="陕西卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/陕西卫视.png" http-user-agent="okHttp/Mod-1.4.0.0",陕西卫视
+http://45.78.61.93:1234/738910838
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="湖北卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/湖北卫视.png" http-user-agent="okHttp/Mod-1.4.0.0",湖北卫视
+http://45.78.61.93:1234/947472496
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="农林卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/农林卫视.png" http-user-agent="okHttp/Mod-1.4.0.0",农林卫视
+http://45.78.61.93:1234/956904896
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="兵团卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/兵团卫视.png" http-user-agent="okHttp/Mod-1.4.0.0",兵团卫视
+http://45.78.61.93:1234/956923145
+
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="CHC影迷电影" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CHC影迷电影.png" http-user-agent="okHttp/Mod-1.4.0.0",CHC影迷电影
+http://45.78.61.93:1234/952383261
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="CHC动作电影" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CHC动作电影.png" http-user-agent="okHttp/Mod-1.4.0.0",CHC动作电影
+http://45.78.61.93:1234/644368714
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="CHC家庭影院" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CHC家庭影院.png" http-user-agent="okHttp/Mod-1.4.0.0",CHC家庭影院
+http://45.78.61.93:1234/644368373
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="最强综艺趴" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/最强综艺趴.png" http-user-agent="okHttp/Mod-1.4.0.0",最强综艺趴
+http://45.78.61.93:1234/629942228
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="赛事最经典" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/赛事最经典.png" http-user-agent="okHttp/Mod-1.4.0.0",赛事最经典
+http://45.78.61.93:1234/646596895
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="体坛名栏汇" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/体坛名栏汇.png" http-user-agent="okHttp/Mod-1.4.0.0",体坛名栏汇
+http://45.78.61.93:1234/629943305
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="四海钓鱼" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/四海钓鱼.png" http-user-agent="okHttp/Mod-1.4.0.0",四海钓鱼
+http://45.78.61.93:1234/637444975
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="嘉佳卡通" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/嘉佳卡通.png" http-user-agent="okHttp/Mod-1.4.0.0",嘉佳卡通
+http://45.78.61.93:1234/614952364
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="经典香港电影" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/经典香港电影.png" http-user-agent="okHttp/Mod-1.4.0.0",经典香港电影
+http://45.78.61.93:1234/625703337
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="抗战经典影片" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/抗战经典影片.png" http-user-agent="okHttp/Mod-1.4.0.0",抗战经典影片
+http://45.78.61.93:1234/617432318
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="新片放映厅" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/新片放映厅.png" http-user-agent="okHttp/Mod-1.4.0.0",新片放映厅
+http://45.78.61.93:1234/619495952
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="咪咕24小时体育台" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/咪咕24小时体育台.png" http-user-agent="okHttp/Mod-1.4.0.0",咪咕24小时体育台
+http://45.78.61.93:1234/654102378
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="24小时城市联赛轮播台" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/24小时城市联赛轮播台.png" http-user-agent="okHttp/Mod-1.4.0.0",24小时城市联赛轮播台
+http://45.78.61.93:1234/915512915
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="武术世界" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/武术世界.png" http-user-agent="okHttp/Mod-1.4.0.0",武术世界
+http://45.78.61.93:1234/958475359
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="上海新闻综合" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/上海新闻综合.png" http-user-agent="okHttp/Mod-1.4.0.0",上海新闻综合
+http://45.78.61.93:1234/651632657
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="上视东方影视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/上视东方影视.png" http-user-agent="okHttp/Mod-1.4.0.0",上视东方影视
+http://45.78.61.93:1234/617290047
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="公共新闻频道" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/公共新闻频道.png" http-user-agent="okHttp/Mod-1.4.0.0",公共新闻频道
+http://45.78.61.93:1234/626064693
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="盐城新闻综合" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/盐城新闻综合.png" http-user-agent="okHttp/Mod-1.4.0.0",盐城新闻综合
+http://45.78.61.93:1234/639731825
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="江阴新闻综合" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/江阴新闻综合.png" http-user-agent="okHttp/Mod-1.4.0.0",江阴新闻综合
+http://45.78.61.93:1234/955227979
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="南通新闻综合" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/南通新闻综合.png" http-user-agent="okHttp/Mod-1.4.0.0",南通新闻综合
+http://45.78.61.93:1234/955227985
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="宜兴新闻综合" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/宜兴新闻综合.png" http-user-agent="okHttp/Mod-1.4.0.0",宜兴新闻综合
+http://45.78.61.93:1234/955227996
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="溧水新闻综合" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/溧水新闻综合.png" http-user-agent="okHttp/Mod-1.4.0.0",溧水新闻综合
+http://45.78.61.93:1234/639737327
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="陕西银龄频道" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/陕西银龄频道.png" http-user-agent="okHttp/Mod-1.4.0.0",陕西银龄频道
+http://45.78.61.93:1234/956909362
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="陕西都市青春频道" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/陕西都市青春频道.png" http-user-agent="okHttp/Mod-1.4.0.0",陕西都市青春频道
+http://45.78.61.93:1234/956909358
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="陕西秦腔频道" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/陕西秦腔频道.png" http-user-agent="okHttp/Mod-1.4.0.0",陕西秦腔频道
+http://45.78.61.93:1234/956909303
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="陕西新闻资讯频道" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/陕西新闻资讯频道.png" http-user-agent="okHttp/Mod-1.4.0.0",陕西新闻资讯频道
+http://45.78.61.93:1234/956909289
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="财富天下" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/财富天下.png" http-user-agent="okHttp/Mod-1.4.0.0",财富天下
+http://45.78.61.93:1234/956923159
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="辽宁公共频道" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/辽宁公共频道.png" http-user-agent="okHttp/Mod-1.4.0.0",辽宁公共频道
+http://45.78.61.93:1234/962045223
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="辽宁生活频道" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/辽宁生活频道.png" http-user-agent="okHttp/Mod-1.4.0.0",辽宁生活频道
+http://45.78.61.93:1234/962045226
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="辽宁影视剧频道" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/辽宁影视剧频道.png" http-user-agent="okHttp/Mod-1.4.0.0",辽宁影视剧频道
+http://45.78.61.93:1234/962067517
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="宁夏文旅频道" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/宁夏文旅频道.png" http-user-agent="okHttp/Mod-1.4.0.0",宁夏文旅频道
+http://45.78.61.93:1234/962067523
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="宁夏经济频道" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/宁夏经济频道.png" http-user-agent="okHttp/Mod-1.4.0.0",宁夏经济频道
+http://45.78.61.93:1234/962067520
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="和美乡途轮播台" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/和美乡途轮播台.png" http-user-agent="okHttp/Mod-1.4.0.0",和美乡途轮播台
+http://45.78.61.93:1234/713591450
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="陕西体育" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/陕西体育.png" http-user-agent="okHttp/Mod-1.4.0.0",陕西体育
+http://45.78.61.93:1234/956909356
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="海南文旅" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/海南文旅.png" http-user-agent="okHttp/Mod-1.4.0.0",海南文旅
+http://45.78.61.93:1234/962067526
+#EXTINF:-1 group-title="精品•咪咕" tvg-name="高清大片" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/高清大片.png" http-user-agent="okHttp/Mod-1.4.0.0",高清大片
+http://45.78.61.93:1234/629943678
 
 #EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV1" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV1.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-1 综合
 http://tnvcn.com:8012/rtp/239.3.1.129:8008
@@ -706,15 +741,15 @@ http://tnvcn.com:8012/rtp/239.3.1.45:8304
 http://tnvcn.com:8012/rtp/239.3.1.44:8184
 #EXTINF:-1 group-title="卫视•咪咕" tvg-name="新疆卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/新疆卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",新疆卫视
 http://tnvcn.com:8012/rtp/239.3.1.167:8192
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="云南卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/云南卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",云南卫视
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="云南卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/云南卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",云南卫视
 http://tnvcn.com:8012/rtp/239.3.1.26:8108
 #EXTINF:-1 group-title="卫视•咪咕" tvg-name="甘肃卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/甘肃卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",甘肃卫视
 http://tnvcn.com:8012/rtp/239.3.1.201:8180
 #EXTINF:-1 group-title="卫视•咪咕" tvg-name="内蒙古卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/内蒙古卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",内蒙古卫视
 http://tnvcn.com:8012/rtp/239.3.1.43:8176
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="西藏卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/西藏卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",西藏卫视
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="西藏卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/西藏卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",西藏卫视
 http://tnvcn.com:8012/rtp/239.3.1.166:8188
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="厦门卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/厦门卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",厦门卫视
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="厦门卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/厦门卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",厦门卫视
 http://tnvcn.com:8012/rtp/239.3.1.143:4120
 #EXTINF:-1 group-title="卫视•咪咕" tvg-name="大湾区卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/大湾区卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",大湾区卫视
 http://tnvcn.com:8012/rtp/239.3.1.161:8001
@@ -725,9 +760,9 @@ http://tnvcn.com:8012/rtp/239.3.1.125:8001
 http://tnvcn.com:8012/rtp/239.3.1.126:8001
 #EXTINF:-1 group-title="卫视•咪咕" tvg-name="睛彩青少" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/睛彩青少.png" http-user-agent="okHttp/Mod-1.5.0.0",睛彩青少
 http://tnvcn.com:8012/rtp/239.3.1.127:8001
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="魅力足球" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/魅力足球.png" http-user-agent="okHttp/Mod-1.5.0.0",魅力足球
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="魅力足球" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/魅力足球.png" http-user-agent="okHttp/Mod-1.5.0.0",魅力足球
 http://tnvcn.com:8012/rtp/239.3.1.201:8001
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="游戏风云" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/游戏风云.png" http-user-agent="okHttp/Mod-1.5.0.0",游戏风云
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="游戏风云" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/游戏风云.png" http-user-agent="okHttp/Mod-1.5.0.0",游戏风云
 http://tnvcn.com:8012/rtp/239.3.1.205:8001
 
 #EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV1" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV1.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-1 综合
@@ -801,7 +836,7 @@ http://j.s.bkpcp.top/jj/sxws
 http://j.s.bkpcp.top/jj/szws
 #EXTINF:-1 group-title="卫视•咪咕" tvg-name="新疆卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/新疆卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",新疆卫视
 http://j.s.bkpcp.top/jj/xjws
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="云南卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/云南卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",云南卫视
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="云南卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/云南卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",云南卫视
 http://j.s.bkpcp.top/jj/ynws
 #EXTINF:-1 group-title="卫视•咪咕" tvg-name="浙江卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/浙江卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",浙江卫视
 http://j.s.bkpcp.top/jj/zjws
@@ -829,9 +864,9 @@ http://j.s.bkpcp.top/jj/scws
 http://j.s.bkpcp.top/jj/gzws
 #EXTINF:-1 group-title="卫视•咪咕" tvg-name="内蒙古卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/内蒙古卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",内蒙古卫视
 http://j.s.bkpcp.top/jj/nmgws
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="西藏卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/西藏卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",西藏卫视
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="西藏卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/西藏卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",西藏卫视
 http://j.s.bkpcp.top/jj/xzws
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="厦门卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/厦门卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",厦门卫视
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="厦门卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/厦门卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",厦门卫视
 http://j.s.bkpcp.top/jj/xmws
 
 #EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV1" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV1.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-1 综合
@@ -905,7 +940,7 @@ http://t.061899.xyz/tl/tl.php?id=sxws
 http://t.061899.xyz/tl/tl.php?id=szws
 #EXTINF:-1 group-title="卫视•咪咕" tvg-name="新疆卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/新疆卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",新疆卫视
 http://t.061899.xyz/tl/tl.php?id=xjws
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="云南卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/云南卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",云南卫视
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="云南卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/云南卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",云南卫视
 http://t.061899.xyz/tl/tl.php?id=ynws
 #EXTINF:-1 group-title="卫视•咪咕" tvg-name="浙江卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/浙江卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",浙江卫视
 http://t.061899.xyz/tl/tl.php?id=zjws
@@ -933,9 +968,9 @@ http://t.061899.xyz/tl/tl.php?id=scws
 http://t.061899.xyz/tl/tl.php?id=gzws
 #EXTINF:-1 group-title="卫视•咪咕" tvg-name="内蒙古卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/内蒙古卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",内蒙古卫视
 http://t.061899.xyz/tl/tl.php?id=nmgws
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="西藏卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/西藏卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",西藏卫视
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="西藏卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/西藏卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",西藏卫视
 http://t.061899.xyz/tl/tl.php?id=xzws
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="厦门卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/厦门卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",厦门卫视
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="厦门卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/厦门卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",厦门卫视
 http://t.061899.xyz/tl/tl.php?id=xmws
 
 #EXTINF:-1 group-title="央视•咪咕" tvg-name="CCTV1" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/CCTV1.png" http-user-agent="okHttp/Mod-1.5.0.0",CCTV-1 综合
@@ -1021,11 +1056,11 @@ http://m.061899.xyz/mg/gsws
 http://m.061899.xyz/mg/qhws
 #EXTINF:-1 group-title="卫视•咪咕" tvg-name="陕西卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/陕西卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",陕西卫视
 http://m.061899.xyz/mg/sxws
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="宁夏卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/宁夏卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",宁夏卫视
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="宁夏卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/宁夏卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",宁夏卫视
 http://m.061899.xyz/mg/nxws
 #EXTINF:-1 group-title="卫视•咪咕" tvg-name="新疆卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/新疆卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",新疆卫视
 http://m.061899.xyz/mg/xjws
-#EXTINF:-1 group-title="卫视•咪咕" tvg-name="西藏卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/西藏卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",西藏卫视
+#EXTINF:-1 group-title="卫视•咪咕" tvg-name="西藏卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/西藏卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",西藏卫视
 http://m.061899.xyz/mg/xzws
 #EXTINF:-1 group-title="卫视•咪咕" tvg-name="兵团卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/兵团卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",兵团卫视
 http://m.061899.xyz/mg/btws
@@ -1196,7 +1231,7 @@ http://107.150.60.122/live/snwshd.m3u8
 #EXTINF:-1 group-title="卫视•咪咕" tvg-name="深圳卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/深圳卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",深圳卫视
 http://107.150.60.122/live/szwshd.m3u8
 
-#EXTINF:-1 group-title="浙江频道" tvg-name="浙江卫视" tvg-logo="https://gitee.com/wsl201/box/raw/main/Sign/浙江卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",浙江卫视4K
+#EXTINF:-1 group-title="浙江频道" tvg-name="浙江卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/浙江卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",浙江卫视4K
 http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 #EXTINF:-1 group-title="浙江频道" tvg-name="浙江卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/浙江卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",浙江卫视
 http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
