@@ -79,7 +79,7 @@ http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.89:6584
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.244:7824
 #EXTINF:-1 group-title="卫视•内网" tvg-name="四川卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/四川卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",四川卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.30:6168
-#EXTINF:-1 group-title="卫视•内网" tvg-name="四川卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/四川卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",四川卫视4K
+#EXTINF:-1 group-title="卫视•内网" tvg-name="四川卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/logo/四川卫视4K.png" http-user-agent="okHttp/Mod-1.5.0.0",四川卫视4K
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.79.51:4520
 #EXTINF:-1 group-title="卫视•内网" tvg-name="重庆卫视" tvg-logo="https://gitee.com/wsl201/oktv/raw/main/Sign/重庆卫视.png" http-user-agent="okHttp/Mod-1.5.0.0",重庆卫视
 http://192.168.10.10:8205/app/rtp2httpd/rtp/238.1.78.31:6176
